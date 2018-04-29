@@ -58,7 +58,7 @@ Data Asset operations:
 ### The Data Chain Echo System
 
 Reference the wiki here
-[[AAA Data Chain Ecosystem Design]]
+[[Ecosystem Tech Design]]
 
 
 ## Data Security
