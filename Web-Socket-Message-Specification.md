@@ -3,9 +3,13 @@
 Clients communicate with node servers through web socket messages. There are two kinds of messages during the communication. One is readonly without changing any object state of the chain; the other one is writable with changing some object states of the chain.
 
 ## Get - readonly query operation
-**get_account_by_name**
+**get_account_by_name** 
 
 `{"method":"call","params":[2,"get_account_by_name",["nathan"]],"id":6}`
+
+**lookup_asset_symbols**
+
+    {"method":"call","params":[2,"lookup_asset_symbols",[["1.3.1","1.3.1","EOS"]]],"id":9}
 
 
 ## Transaction - writable operation
