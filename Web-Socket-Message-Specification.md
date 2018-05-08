@@ -9,8 +9,11 @@ Clients communicate with node servers through web socket messages. There are two
 
 **lookup_asset_symbols**
 
-    {"method":"call","params":[2,"lookup_asset_symbols",[["1.3.1","1.3.1","EOS"]]],"id":9}
+`{"method":"call","params":[2,"lookup_asset_symbols",[["1.3.1","1.3.1","EOS"]]],"id":9}`
 
+**get_block**
+
+`{"method":"call","params":[2,"get_block",[90]],"id":79}`
 
 ## Transaction - writable operation
 **create account**
