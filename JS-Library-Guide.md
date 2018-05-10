@@ -1,4 +1,4 @@
-# JS Library Guid
+# JS Library Guide
 ## TestNet Nodes
 > **node address formate**:  ws://[ip address]:[port]
 
