@@ -1,6 +1,6 @@
 ## AAAChain Ecosystem Tech Design
 
-![arc](http://47.98.107.96:11111/ipfs/QmciviLMzi2SyM1A8TxtPVm1Dk4fkeyVpRiYNm1VvekuEX)
+![arc](http://47.98.107.96:11111/ipfs/QmbQpmxgZdEaNf6MHBW6KH7DLaLEjESpZHPxJKtbGgfBpQ)
 
 The Auth-Server is a conventional centralized app server plus backend database. It was utilized to create new accounts, authenticating existing accounts and store data related to login and account.
 
