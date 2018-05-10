@@ -1,8 +1,10 @@
 # JS Library Guide
+
 ## TestNet Nodes
 > **node address formate**:  ws://[ip address]:[port]
 
 > **eg**: ws://47.98.107.97:1013 
+
 ## Dev Environment Setup
 **IDE Recommended** - WebStorm
 
@@ -10,7 +12,9 @@
 
 ** Dependency Packages Install** - Supporting JavaScript ES6
 > npm install babel-core  --save-dev
+
 > npm install babel-loader --save-dev
+
 > npm install babel-preset-es2015 --save-dev
 
 ## AAA JS Library
