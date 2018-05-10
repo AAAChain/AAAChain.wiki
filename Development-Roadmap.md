@@ -28,7 +28,7 @@ It can ensure the data privacy, data security, also it will enable the economic 
 
 # Milestone V0.9: data node
 
--   Fully integrate IPFS network as data node in aaa chain
+-   Experimental integrate IPFS network as data node in aaa chain
 -   Data node support account and token, will receive token awards by saving data
 -   Data node voting
 -   VM and smart contract ready
